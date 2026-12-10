@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap');
+
+:root {
+  --site-paper: #f7f5ef;
+  --site-ink: #25352d;
+  --site-muted: #69746b;
+  --site-green: #536b52;
+  --site-line: #deded3;
+  --site-rust: #a7654b;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--site-paper);
+  color: var(--site-ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+#mainNav,
+#mainNav.is-fixed {
+  background: var(--site-paper);
+  border-bottom: 1px solid var(--site-line);
+}
+
+#mainNav .navbar-brand,
+#mainNav .navbar-nav > li.nav-item > a.nav-link,
+#mainNav .navbar-toggler {
+  color: var(--site-ink);
+  font-family: "DM Sans", sans-serif;
+}
+
+#mainNav .navbar-brand { color: var(--site-green); }
+
+#mainNav .navbar-nav > li.nav-item > a.nav-link {
+  color: var(--site-muted);
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: normal;
+  text-transform: none;
+}
+
+#mainNav .navbar-brand:hover,
+#mainNav .navbar-nav > li.nav-item > a.nav-link:hover {
+  color: var(--site-green);
+}
+
+header.masthead {
+  background-color: #647360;
+  border-bottom: 5px solid #d9dfd1;
+}
+
+header.masthead:before { background-color: #26372e; opacity: .52; }
+
+header.masthead h1,
+header.masthead h2,
+header.masthead .subheading,
+header.masthead .meta {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+header.masthead .page-heading h1,
+header.masthead .site-heading h1,
+header.masthead .post-heading h1,
+header.masthead .post-heading h2 {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+header.masthead .page-heading .subheading,
+header.masthead .site-heading .subheading,
+header.masthead .post-heading .subheading,
+header.masthead .post-heading .meta {
+  font-family: "DM Sans", sans-serif;
+}
+
+.resume-page header.masthead .site-heading h1 {
+  color: #e6c6a5;
+  text-shadow: 0 2px 8px rgb(28 40 32 / 75%);
+}
+
+h1, h2, h3, h4, h5, h6,
+.post-title, .post-subtitle, .section-heading {
+  color: var(--site-ink);
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+a { color: var(--site-green); }
+a:hover, a:focus { color: var(--site-rust); }
+
+.post-preview > a { color: var(--site-ink); }
+.post-preview > a:hover { color: var(--site-green); }
+.post-meta, .caption, .text-muted { color: var(--site-muted) !important; }
+
+hr, footer.border-top { border-color: var(--site-line) !important; }
+footer { background: #eeeee6; }
+
+.btn-primary {
+  background-color: var(--site-green);
+  border-color: var(--site-green);
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: #405640;
+  border-color: #405640;
+}
+
+.form-control:focus {
+  border-color: #9aaa91;
+  box-shadow: 0 0 0 .2rem rgb(83 107 82 / 18%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
